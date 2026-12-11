@@ -1,0 +1,6 @@
+{
+  "name": "MagicCut Pro",
+  "description": "All-in-one manual film editing, VFX, magic effects, actor replacement, 3D compositing, color grading, audio mixing, and production studio with 100 departments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path
+        name="camera_captures"
+        path="camera_captures/" />
+    <files-path
+        name="imported_media"
+        path="imported_media/" />
+    <files-path
+        name="exports"
+        path="exports/" />
+    <files-path
+        name="apk_packages"
+        path="apk_packages/" />
+</paths>
